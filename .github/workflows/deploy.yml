@@ -37,6 +37,20 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Build theme CSS
+        working-directory: themes/congo
+        run: npm ci --no-audit --no-fund
+      - name: Compile Tailwind CSS
+        run: |
+          NODE_ENV=production ./themes/congo/node_modules/.bin/tailwindcss \
+            -c themes/congo/tailwind.config.js \
+            -i themes/congo/assets/css/main.css \
+            -o themes/congo/assets/css/compiled/main.css \
+            --minify
       - name: Build with Hugo
         env:
           HUGO_ENVIRONMENT: production

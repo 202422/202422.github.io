@@ -1,6 +1,6 @@
 # 202422.github.io
 
-Personal website & portfolio of **COMPAORE Yolemba Harold Judicaël** — Junior GenAI Developer @ Syntax Morocco.
+Personal website & portfolio of **COMPAORE Yolemba Harold Judicaël** — AI Developer.
 
 🔗 **Live site:** https://202422.github.io
 
@@ -30,7 +30,7 @@ my-site/
 ├── content/                # Site content (Markdown)
 │   ├── _index.md           #   homepage
 │   ├── blogs/              #   blog posts (one folder per post)
-│   └── resume/             #   resume page
+│   └── career/             #   career page
 ├── layouts/                # Template overrides
 │   └── _partials/home/profile.html   # custom homepage heading
 ├── assets/img/             # Images (e.g. author.jpg profile photo)

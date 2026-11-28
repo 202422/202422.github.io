@@ -1,0 +1,15 @@
+/* Extra breathing room between the table of contents and the article body */
+@media (min-width: 1024px) {
+  .toc-content-gap {
+    padding-left: 5rem;
+  }
+}
+
+/* Highlight the TOC entry for the section currently in view */
+.toc a.toc-active {
+  color: rgba(var(--color-primary-600), 1);
+  font-weight: 600;
+}
+.dark .toc a.toc-active {
+  color: rgba(var(--color-primary-400), 1);
+}

@@ -1,0 +1,27 @@
+locale = "fr"
+label = "Français"
+direction = "ltr"
+weight = 2
+
+title = "COMPAORE Yolemba Harold Judicaël"
+
+[params]
+  dateFormat = "2 January 2006"
+
+  mainSections = ["blogs"]
+  description = "Développeur IA"
+
+[params.homepage]
+  heading = "Bonjour, je suis Harold 😁"
+
+[params.author]
+  name = "COMPAORE Yolemba Harold Judicaël"
+  image = "img/author.jpg"
+  headline = "Développeur IA"
+  bio = "Développeur IA"
+  links = [
+    { email = "mailto:haroldcompaore07@gmail.com" },
+    { github = "https://github.com/202422" },
+    { linkedin = "https://www.linkedin.com/in/harold18/" },
+    { phone = "tel:+212658809976" },
+  ]

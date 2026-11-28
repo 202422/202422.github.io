@@ -1,4 +1,4 @@
 ---
 title: "Home"
-description: "Data Scientist"
+description: "AI Developer"
 ---

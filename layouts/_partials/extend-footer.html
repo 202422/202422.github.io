@@ -1,0 +1,11 @@
+{{ $jsTocScrollspy := resources.Get "js/toc-scrollspy.js" }}
+{{ if $jsTocScrollspy }}
+  {{ $algorithm := .Site.Params.fingerprintAlgorithm | default "sha256" }}
+  {{ $jsTocScrollspy = $jsTocScrollspy | resources.Minify | resources.Fingerprint $algorithm }}
+  <script
+    type="text/javascript"
+    src="{{ $jsTocScrollspy.Permalink }}"
+    integrity="{{ $jsTocScrollspy.Data.Integrity }}"
+    defer
+  ></script>
+{{ end }}
